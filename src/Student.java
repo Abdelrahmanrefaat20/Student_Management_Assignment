@@ -15,8 +15,8 @@ public class Student {
     public Student(int id, String name, double mathGrade, double scienceGrade) {
         this.id = id;
         this.name = name;
-        setMathGrade(mathGrade);
-        setScienceGrade(scienceGrade);
+        this.mathGrade= mathGrade;
+        this.scienceGrade=  scienceGrade;
         studentCount++;
     }
 
